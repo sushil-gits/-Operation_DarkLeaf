@@ -1,0 +1,1 @@
+python3 scripts/forensic_triage.py --img lecture-file.img --log lecture-file.log --pcap lecture-file.pcap
